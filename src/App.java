@@ -7,17 +7,20 @@ import java.util.*;
  * 
  *  Basic task (up to B+ level): Take input from the user. Output if the number is even or odd.
  *  
- *  Moderate task (up to A level): Do all of the above AND check to see if the number is divisible 
+ *  Moderate task (up to A- level): Do all of the above AND check to see if the number is divisible 
  *  by 3 and/or 5:
  *  If the number is divisible by 3 but not 5, print "The number is divisible by 3."
  *  If the number is divisible by 5 but not 3, print "The number is divisible by 5."
  *  If divisible by both 3 and 5, print "The number is divisible by both 3 and 5."
  *  If the number is not divisible by 3 or 5, print "The number is not divisible by 3 or 5"
  * 
- *  Challenge task (up to A+ level): Complete both of the above AND check to see if the number 
- *  is greater than 0 and less than 100. If the number is less than 0 or above 100, say "Wrong number!".
- *  If the number is between 0 and 100, check to see if it is a prime number. A prime number less than
- *  100 should be divisible by itself and 1 but not by 2, 3, 5, or 7.
+ *  Challenge tasks (up to A+ level): 
+ *  Up to A:
+ *    Modify your code to see if the number is greater than 0 and less than 100. 
+ *    If the number is less than 0 or above 100, say "Wrong number!" and don't check divisibility. 
+ *  Up to A+:
+ *    Modify your code to see if your number is prime. A prime number less than  100 should be 
+ *    divisible by itself and 1 but not by 2, 3, 5, or 7.
  * 
  *  EXAMPLE USAGE:
  *  With input of 3:
@@ -55,8 +58,6 @@ import java.util.*;
  *      "The number is not divisible by 3 or 5"
  *  
  *      Challenge:
- *      "The number was odd"
- *      "The number is not divisible by 3 or 5"
  *      "Wrong number!"
  *  
  */
@@ -65,18 +66,7 @@ public class App {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        //Complete basic task below:
-
-
-
-
-        //Complete moderate task below:
-
-
-
-
-        //Complete challenge task below:
-
+       
 
         
     }
